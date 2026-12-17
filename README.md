@@ -15,7 +15,7 @@ Most of my projects start with "wait, could I make that?" and then Claude and I 
       <h3><a href="https://nichenaut.app">Nichenaut</a></h3>
       A party game where the weirder your answer, the further you fly into space.
       <br /><br />
-      <b>21,000+ players</b> in its first month.
+      <b>160,000 players</b> in three months.
     </td>
     <td width="50%" valign="top">
       <a href="https://www.howengineswork.com"><img src="images/how-engines-work.jpg" alt="How Engines Work" /></a>
