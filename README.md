@@ -22,7 +22,7 @@ Most of my projects start with "wait, could I make that?" and then Claude and I 
       <h3><a href="https://www.howengineswork.com">How Engines Work</a></h3>
       Cars, planes and engines explained with demos you can actually play with.
       <br /><br />
-      <b>3,855 visitors</b> from 127 countries.
+      <b>4,000+ visitors</b> from 127 countries.
     </td>
   </tr>
 </table>
