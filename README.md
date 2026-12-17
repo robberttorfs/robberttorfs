@@ -34,7 +34,7 @@ Most of my projects start with "wait, could I make that?" and then Claude and I 
       <h3>ESAT Practice</h3>
       Revision for the ESAT using real exam questions and timed mocks.
       <br /><br />
-      <b>3,233 questions</b> answered by me and my friends.
+      <b>3,300+ questions</b> answered by me and my friends.
     </td>
     <td width="50%" valign="top">
       <img src="images/aria-home.jpg" alt="Aria" />
